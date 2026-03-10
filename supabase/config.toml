@@ -1,0 +1,16 @@
+project_id = "bagoajkfsaphmtomuowf"
+
+[functions.subscription-expiry-notify]
+verify_jwt = false
+
+[functions.halopesa-push]
+verify_jwt = false
+
+[functions.confirm-payment]
+verify_jwt = false
+
+[functions.check-subscription]
+verify_jwt = false
+
+[functions.activate-token]
+verify_jwt = false
